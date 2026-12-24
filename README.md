@@ -31,23 +31,25 @@ claude plugin install sisyphus --marketplace lufaiadm/sisyphus-mod
 
 ## Optional: no orange flash at startup
 
-Claude Code draws its own mascot for a moment before mods load. To make that one white too, save this as `~/.claude/themes/sisyphus.json`, then pick **Sisyphus** in `/theme`:
+Claude Code draws its own orange mascot for a moment before mods load, so the mod can't recolor it. A theme bundled with a plugin loads too late as well. A theme in your own `~/.claude/themes/` folder loads in time.
 
-```json
-{
-  "name": "Sisyphus",
-  "base": "dark",
-  "overrides": { "clawd_body": "#ffffff" }
-}
+Paste this in your shell (macOS or Linux):
+
+```sh
+mkdir -p ~/.claude/themes && echo '{"name":"Sisyphus","base":"dark","overrides":{"clawd_body":"#ffffff"}}' > ~/.claude/themes/sisyphus.json
 ```
 
-On a light terminal, use `"base": "light"` and a dark color instead.
+Then restart Claude Code and pick **Sisyphus** in `/theme`. It is the standard dark theme with a white mascot, and it replaces the theme you use now.
+
+On a light terminal, change `dark` to `light` and `#ffffff` to `#000000` in the command.
 
 ## Uninstall
 
 ```sh
 claude plugin uninstall sisyphus
 ```
+
+If you added the theme, pick another one in `/theme` and delete `~/.claude/themes/sisyphus.json`.
 
 ## License
 
