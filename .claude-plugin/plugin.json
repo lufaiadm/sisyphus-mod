@@ -1,0 +1,7 @@
+{
+  "name": "sisyphus",
+  "version": "0.1.0",
+  "description": "Replaces the Claude Code welcome mascot with an animated, black-and-white Claude Sisyphus pushing his boulder uphill",
+  "author": { "name": "lufaiadm" },
+  "license": "MIT"
+}

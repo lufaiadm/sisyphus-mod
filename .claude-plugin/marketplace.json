@@ -1,0 +1,5 @@
+{
+  "name": "sisyphus-mod",
+  "owner": { "name": "lufaiadm" },
+  "plugins": [{ "name": "sisyphus", "source": "./" }]
+}
